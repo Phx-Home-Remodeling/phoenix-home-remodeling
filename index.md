@@ -13,6 +13,7 @@ The projects Phoenix Home Remodeling wrote about in November 2026, each with its
 - [The Ghost write-up](https://phoenix-home-remodeling-site.ghost.io/for-a-bathroom-remodel-in-chandler-pick-one-bold-finish-and-keep-everything-else-quiet/)
 - [The WordPress.com write-up](https://phxhomeremodelingus.wordpress.com/2026/11/20/penny-round-mosaic-is-the-tile-that-earns-its-place-in-a-bathroom-remodel-in-chandler/)
 - [The Wix write-up](https://phxhomeremodel.wixsite.com/phxhomeremodeling/post/matte-black-fixtures-in-a-bathroom-remodel-in-chandler-show-hard-water-spots-fas-mx4xclom)
+- [The Notion write-up](https://enchanted-creator-680.notion.site/Remodel-vocabulary-for-a-guest-bathroom-424772dfa37881d19708ffb097e619f5)
 
 ---
 
